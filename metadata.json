@@ -1,0 +1,6 @@
+{
+  "name": "ClearStep — Private Cognitive, Visual & Motor Autonomy Companion",
+  "description": "100% on-device plain-language decoder, dyslexia & ADHD reading ruler, switch-access controller, and WCAG 2.2 AAA autonomy companion for high-stakes documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
